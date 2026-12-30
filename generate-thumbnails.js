@@ -38,5 +38,5 @@ fs.readdirSync(inputDir).forEach(file => {
       console.error(`❌ Erreur avec ${file}`, err);
     });
 });
-
+//npm install sharp
 //node generate-thumbnails.js

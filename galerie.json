@@ -1018,5 +1018,45 @@
     "tags": [],
     "perso": ["victoria"],
     "thumbnail": "/portfolio/Images/Galerie/Thumbs/Victoria(31.05.26).png"
+  },
+  {
+    "src": "/portfolio/Images/Galerie/Full/feminity(22.11.26).png",
+    "date": "2026-11-22",
+    "title": "Feminity",
+    "tags": [],
+    "perso": [],
+    "thumbnail": "/portfolio/Images/Galerie/Thumbs/feminity(22.11.26).png"
+  },
+  {
+    "src": "/portfolio/Images/Galerie/Full/portrait(12.03.26).png",
+    "date": "2026-03-12",
+    "title": "Portrait",
+    "tags": [],
+    "perso": ["julia"],
+    "thumbnail": "/portfolio/Images/Galerie/Thumbs/portrait(12.03.26).png"
+  },
+  {
+    "src": "/portfolio/Images/Galerie/Full/poupette(06.24).png",
+    "date": "2024-06-01",
+    "title": "Poupette",
+    "tags": [],
+    "perso": ["poupette"],
+    "thumbnail": "/portfolio/Images/Galerie/Thumbs/poupette(06.24).png"
+  },
+  {
+    "src": "/portfolio/Images/Galerie/Full/linoarmanti(06.11.26).png",
+    "date": "2026-11-06",
+    "title": "Linogravure Armanti",
+    "tags": [],
+    "perso": ["armanti"],
+    "thumbnail": "/portfolio/Images/Galerie/Thumbs/linoarmanti(06.11.26).png"
+  },
+  {
+    "src": "/portfolio/Images/Galerie/Full/celine fond (11.10.25).png",
+    "date": "2025-10-11",
+    "title": "Super Céline de la Touteam",
+    "tags": [],
+    "perso": [],
+    "thumbnail": "/portfolio/Images/Galerie/Thumbs/celine fond (11.10.25).png"
   }
 ]
